@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Page Navigation"
+  short_description: "Move through Scholar result pages"
+  default_prompt: "Use $gs-navigate-pages to continue through Google Scholar result pages after a search."

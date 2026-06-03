@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Researcher"
+  short_description: "Search Google Scholar, track citations, export to Zotero"
+  default_prompt: "Use $gs-researcher to search Google Scholar, follow citations, and export promising papers to Zotero."

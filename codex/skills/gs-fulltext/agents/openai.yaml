@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Full Text"
+  short_description: "Find PDF, DOI, and publisher links"
+  default_prompt: "Use $gs-fulltext to locate the best full-text access links for a Google Scholar result."

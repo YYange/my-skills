@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Results Reporter"
+  short_description: "Build empirical tables, models, and framework figures."
+  default_prompt: "Use $empirical-results-reporter to produce my variable definitions, conceptual model figure, descriptive statistics, and regression results in journal style."

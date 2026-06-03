@@ -1,0 +1,39 @@
+\begin{table}[pos=h]
+\centering
+\caption{[TABLE TITLE]}
+\label{tab:[LABEL]}
+\footnotesize
+\begin{tabular}{lc}
+\toprule
+\textbf{Variables} & \textbf{Coefficient} \\
+\midrule
+\multicolumn{2}{l}{\textbf{Independent Variables}} \\
+[VAR 1 NAME] & {[COEF1][STARS]} \\
+& {([SE1])} \\
+[VAR 2 NAME] & {[COEF2][STARS]} \\
+& {([SE2])} \\
+[VAR 3 NAME] & {[COEF3][STARS]} \\
+& {([SE3])} \\
+\midrule
+\multicolumn{2}{l}{\textbf{Control Variables}} \\
+\multicolumn{2}{l}{\textbf{[CONTROL BLOCK 1]}} \\
+[CONTROL 1 NAME] & {[COEF][STARS]} \\
+& {([SE])} \\
+\multicolumn{2}{l}{\textbf{[CONTROL BLOCK 2]}} \\
+[CONTROL 2 NAME] & {[COEF][STARS]} \\
+& {([SE])} \\
+\midrule
+[FIXED EFFECT 1] & [YES/NO] \\
+[FIXED EFFECT 2] & [YES/NO] \\
+\midrule
+Intercept & {[INTERCEPT]} \\
+& {([INTERCEPT SE])} \\
+\midrule
+Observations & [N] \\
+Pseudo $R^2$ & {[R2]} \\
+Log-likelihood & {[LOGLIK]} \\
+Dispersion parameter ($\alpha$ or $\theta$) & {[DISPERSION]} \\
+\bottomrule
+\multicolumn{2}{l}{\footnotesize{Note: Standard errors in parentheses. * $p <$ 0.10, ** $p <$ 0.05, *** $p <$ 0.01.}} \\
+\end{tabular}
+\end{table}

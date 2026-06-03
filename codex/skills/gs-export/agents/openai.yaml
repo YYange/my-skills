@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Zotero Export"
+  short_description: "Export Scholar papers into Zotero"
+  default_prompt: "Use $gs-export to export one or more Google Scholar papers into Zotero."

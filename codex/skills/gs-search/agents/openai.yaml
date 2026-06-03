@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Search"
+  short_description: "Search Google Scholar for academic papers"
+  default_prompt: "Use $gs-search to find Google Scholar papers about a topic and summarize the strongest results."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Advanced Search"
+  short_description: "Run filtered Google Scholar searches"
+  default_prompt: "Use $gs-advanced-search to search Google Scholar with author, journal, year, or phrase filters."

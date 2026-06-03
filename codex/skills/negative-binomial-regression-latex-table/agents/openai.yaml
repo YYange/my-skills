@@ -1,0 +1,4 @@
+interface:
+  display_name: "NB Regression Tables"
+  short_description: "Create LaTeX negative-binomial results tables."
+  default_prompt: "Generate a negative-binomial regression LaTeX table in my paper style."

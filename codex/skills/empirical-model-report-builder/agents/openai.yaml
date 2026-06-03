@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Model Report Builder"
+  short_description: "Build variable-driven empirical model reports from raw data."
+  default_prompt: "Use this skill when I provide data and variable roles and need a complete empirical report with model diagnostics."

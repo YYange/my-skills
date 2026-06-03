@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Cited By"
+  short_description: "Trace papers citing a Scholar result"
+  default_prompt: "Use $gs-cited-by to find papers that cite a Google Scholar result."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Journal Browser Watcher"
+  short_description: "Watch academic journal updates daily"
+  default_prompt: "Use $academic-journal-browser-watcher to create a Desktop journal tracker workbook if missing, then check subscribed journals and update it with verified new papers."
